@@ -6,7 +6,9 @@
 `invent-practical-software-web-f050` projesi için modüler bileşenler, güvenlik/sınır kontrolleri ve doğrulama adımları tek depoda birleştirilmiştir.
 
 ## Üretilen Dosyalar
+- `README.md`
 - `app.py`
+- `core.py`
 
 ## Küme Ekip Rolleri (10-Node)
 | Düğüm | Uzmanlık Rolü | Odak Dosya |
